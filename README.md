@@ -153,12 +153,6 @@ npm run compile
 4. En **Emitir registro**, subir el PDF oficial, introducir `ADMIN_API_KEY` y registrar.
 5. En **Verificar**, cualquier usuario sube el mismo PDF y comprueba autenticidad (solo lectura en cadena).
 
-## Seguridad (recordatorios)
-
-- No subas `.env` ni claves privadas al repositorio.
-- `ADMIN_API_KEY` solo para operadores del municipio; rota la clave si se filtra.
-- `MUNICIPAL_PRIVATE_KEY` debe vivir solo en el servidor; nunca en el bundle del frontend.
-- En producción, refuerza la API (HTTPS, IP allowlist, rate limit, auditoría).
 
 ## Licencia
 
